@@ -50,6 +50,9 @@ const TEXTS = {
     timerEyebrow: "btw, I've built an app",
     timerText: "A Go clock for your phone that lies next to the board – right in the browser, no install needed.",
     timerOpen: "Open the timer",
+    josekiEyebrow: "...And another app",
+    josekiText: "Learn the classic corner openings of Go step by step from a friendly spider sensei – made for beginners, best on a phone.",
+    josekiOpen: "Open the joseki teacher",
     timerGithub: "On GitHub",
   },
   de: {
@@ -97,6 +100,9 @@ const TEXTS = {
     timerEyebrow: "btw, ich habe eine App gebaut",
     timerText: "Eine Go-Uhr fürs Handy, die neben dem Brett liegt – direkt im Browser, ohne Installation.",
     timerOpen: "Timer öffnen",
+    josekiEyebrow: "...und noch eine App",
+    josekiText: "Lerne die klassischen Eckjoseki im Go Schritt für Schritt von einem freundlichen Spinnen-Sensei – für Anfängerinnen gemacht, am besten auf dem Handy.",
+    josekiOpen: "Joseki-Lehrer öffnen",
     timerGithub: "Zu GitHub",
   },
 };
